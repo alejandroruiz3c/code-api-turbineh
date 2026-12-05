@@ -10,7 +10,7 @@ const VIEWS: readonly ReportView[] = ["people", "library", "orchestration"];
 
 /**
  * GET /v1/ops/owner-report?since=&until=&days=&format=json|csv&view=people|library|orchestration — the owner usage
- * report across products (ADR-0061): per account for the YES IF library and Intelligence Orchestration, the combined
+ * report across products (ADR-0061): per account for the yesAI library and Intelligence Orchestration, the combined
  * per-person view, totals and the last 7 days vs the 7 before. CSV returns one view (default `people`). TurbineH staff
  * only; 404 for everyone else.
  */

@@ -1,7 +1,7 @@
 import type { ProductHelp } from "@turbineh/engine";
 
 /**
- * A question about TurbineH ("what can you do?", ADR-0069): what it builds, each use case with an example request the
+ * A question about yesAI ("what can you do?", ADR-0069): what it builds, each use case with an example request the
  * library covers (one click fills the need). Same content as the API's `{ kind: "help" }`, the CLI and MCP; nothing was
  * planned or built.
  */

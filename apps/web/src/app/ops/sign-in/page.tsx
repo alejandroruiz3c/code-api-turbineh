@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { StaffSignIn } from "./staff-sign-in";
 
 export const metadata: Metadata = {
-  title: "Staff sign-in — CODE-API-TURBINEH",
+  title: "Staff sign-in — yesAI",
   robots: { index: false },
 };
 
@@ -22,9 +22,9 @@ export default async function StaffSignInPage({
   return (
     <main className="mx-auto max-w-lg px-6 py-24">
       <p className="eyebrow">Internal · staff only</p>
-      <h1 className="mt-2 text-3xl font-semibold text-white">Staff sign-in</h1>
+      <h1 className="mt-2 text-3xl font-semibold text-cream">Staff sign-in</h1>
       <p className="mt-3 text-sm text-muted">
-        Sign in with the GitHub account TurbineH has on its staff list to open the internal pages.
+        Sign in with the GitHub account yesAI has on its staff list to open the internal pages.
       </p>
       <StaffSignIn callbackURL={target} />
     </main>

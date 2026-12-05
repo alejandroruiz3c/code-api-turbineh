@@ -80,9 +80,9 @@ export function GithubConnect({
       <p className="text-xs text-muted">
         Why two options: GitHub only lets an app open pull requests on private repositories with its
         broad <code>repo</code> permission (read and write code of every repository you can access).
-        For public repositories the narrower <code>public_repo</code> is enough. TurbineH writes
-        only to a new <code>turbineh/…</code> branch of the repository you pick, never merges, and
-        stores the access encrypted; disconnect at any time.
+        For public repositories the narrower <code>public_repo</code> is enough. yesAI writes only
+        to a new <code>turbineh/…</code> branch of the repository you pick, never merges, and stores
+        the access encrypted; disconnect at any time.
       </p>
     </div>
   );

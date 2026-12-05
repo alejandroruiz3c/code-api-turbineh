@@ -3,7 +3,7 @@ import { Logo } from "@/components/logo";
 import { EMAIL_PURPOSE } from "@/lib/contact";
 
 export const metadata: Metadata = {
-  title: "Free access — YES IF for Builders",
+  title: "Free access — yesAI for Builders",
   robots: { index: false },
 };
 
@@ -17,8 +17,8 @@ export default async function AccessPage({
   return (
     <main className="mx-auto flex min-h-[80vh] max-w-md flex-col justify-center px-6">
       <Logo />
-      <h1 className="mt-8 text-3xl font-semibold text-white">Free access</h1>
-      <p className="mt-2 text-sm text-muted">
+      <h1 className="display mt-10 text-5xl text-ink">Free access</h1>
+      <p className="mt-4 text-base text-muted">
         Verified software capabilities, ready to integrate. Free and open: just your email, no
         invitation, no card.
       </p>
@@ -36,7 +36,7 @@ export default async function AccessPage({
           autoFocus
           maxLength={254}
           aria-describedby="email-purpose"
-          className="rounded-md border border-line bg-navy-900 px-3 py-2.5 text-sm text-white"
+          className="border border-line bg-soft px-3 py-3 text-base text-ink focus:border-blue focus:outline-none"
         />
         <p id="email-purpose" className="text-xs text-muted" data-testid="email-purpose">
           {EMAIL_PURPOSE}
@@ -48,7 +48,7 @@ export default async function AccessPage({
         ) : null}
         <button
           type="submit"
-          className="mt-2 rounded-full bg-amber px-5 py-2.5 text-sm font-semibold text-navy"
+          className="mt-2 bg-blue px-5 py-3 text-base font-medium text-white transition-colors hover:bg-blue-hover"
         >
           Enter
         </button>

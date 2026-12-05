@@ -7,7 +7,7 @@ import { summarize, workspaceActivity } from "@/server/activity";
 import { getCaller } from "@/server/caller";
 
 export const dynamic = "force-dynamic";
-export const metadata: Metadata = { title: "Activity · YES IF for Builders" };
+export const metadata: Metadata = { title: "Activity · yesAI for Builders" };
 
 /** Workspace activity & reports: measured figures per flow (no internal cost is ever shown). */
 export default async function ActivityPage() {

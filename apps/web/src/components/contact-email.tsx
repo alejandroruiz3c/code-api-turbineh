@@ -54,7 +54,7 @@ export function EmailForm({
           maxLength={254}
           value={email}
           onChange={(e) => onEmail(e.target.value)}
-          className="min-w-56 flex-1 rounded-md border border-line bg-navy-900 px-3 py-2 text-sm text-white"
+          className="min-w-56 flex-1 rounded-md border border-line bg-navy-900 px-3 py-2 text-sm text-cream"
         />
         <button
           type="submit"

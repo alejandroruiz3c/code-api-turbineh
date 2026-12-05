@@ -146,7 +146,7 @@ export function DeployForMe({ id, onDone }: { id: string; onDone: () => void }) 
             <div className="flex items-start justify-between gap-4">
               <div>
                 <p className="eyebrow">Optional</p>
-                <h2 id="deploy-title" className="mt-1 text-xl font-semibold text-white">
+                <h2 id="deploy-title" className="mt-1 text-xl font-semibold text-cream">
                   Put your app online for you
                 </h2>
               </div>
@@ -154,7 +154,7 @@ export function DeployForMe({ id, onDone }: { id: string; onDone: () => void }) 
                 type="button"
                 aria-label="Close"
                 onClick={() => setOpen(false)}
-                className="text-muted hover:text-white"
+                className="text-muted hover:text-cream"
               >
                 ✕
               </button>
@@ -218,7 +218,7 @@ export function DeployForMe({ id, onDone }: { id: string; onDone: () => void }) 
                 }}
               >
                 <fieldset className="rounded-xl border border-line p-4">
-                  <legend className="px-1 text-sm font-semibold text-white">
+                  <legend className="px-1 text-sm font-semibold text-cream">
                     1 · Hosting — Vercel
                   </legend>
                   {vercelSignIn ? (
@@ -228,7 +228,7 @@ export function DeployForMe({ id, onDone }: { id: string; onDone: () => void }) 
                       ) : (
                         <a
                           href={`/deploy/vercel/connect?build=${id}`}
-                          className="rounded-full bg-white px-4 py-2 font-semibold text-navy"
+                          className="rounded-full bg-cream px-4 py-2 font-semibold text-navy"
                         >
                           ▲ Connect Vercel
                         </a>
@@ -279,7 +279,7 @@ export function DeployForMe({ id, onDone }: { id: string; onDone: () => void }) 
                 </fieldset>
 
                 <fieldset className="rounded-xl border border-line p-4">
-                  <legend className="px-1 text-sm font-semibold text-white">2 · Database</legend>
+                  <legend className="px-1 text-sm font-semibold text-cream">2 · Database</legend>
                   <div className="flex flex-wrap gap-4 text-sm">
                     <label className="flex items-center gap-2">
                       <input
@@ -350,7 +350,7 @@ export function DeployForMe({ id, onDone }: { id: string; onDone: () => void }) 
                     className="mt-0.5"
                     required
                   />
-                  I authorise TurbineH to create a project and a database in my accounts. Access is
+                  I authorise yesAI to create a project and a database in my accounts. Access is
                   used once, encrypted while in use and deleted when the deployment ends.
                 </label>
                 {notice ? (

@@ -5,7 +5,7 @@ interface Summary {
   active: { prefix: string; createdAt: string; dailyTokenQuota: number } | null;
   last30d: { calls: number; inputTokens: number; outputTokens: number };
   today: { calls: number; tokens: number };
-  /** Trial of the TurbineH orchestration for this account, across all its AI apps (null = no cap). */
+  /** Trial of the yesAI orchestration for this account, across all its AI apps (null = no cap). */
   trial?: {
     spentUsd: number;
     capUsd: number;
@@ -19,7 +19,7 @@ const fmt = (n: number) => n.toLocaleString("en");
 const usd = (n: number) => `$${n.toFixed(2)}`;
 
 /**
- * AI access for apps built with the orchestrator (ADR-0029): the app uses TurbineH's AI through a per-app token, so the
+ * AI access for apps built with the orchestrator (ADR-0029): the app uses yesAI's AI through a per-app token, so the
  * client configures no AI keys. The token is shown once; usage is shown in calls and tokens.
  */
 export function AiAccess({ id }: { id: string }) {
@@ -58,7 +58,7 @@ export function AiAccess({ id }: { id: string }) {
     <div className="flex flex-col gap-3 text-sm">
       <p className="text-muted">
         This app reaches a model in one of two ways, by configuration only: the{" "}
-        <strong>TurbineH gateway</strong> — set <code className="text-teal">TURBINEH_AI_TOKEN</code>{" "}
+        <strong>yesAI gateway</strong> — set <code className="text-teal">TURBINEH_AI_TOKEN</code>{" "}
         (Deploy for me does it for you) — or <strong>your own OpenAI-compatible provider</strong> —
         leave the token empty and set <code className="text-teal">AI_BASE_URL</code>,{" "}
         <code className="text-teal">AI_API_KEY</code> and{" "}
@@ -109,7 +109,7 @@ export function AiAccess({ id }: { id: string }) {
       {summary?.trial ? (
         summary.trial.reached ? (
           <p role="status" data-testid="ai-trial" className="text-amber">
-            You&apos;ve reached the trial limit of the TurbineH orchestration (
+            You&apos;ve reached the trial limit of the yesAI orchestration (
             {usd(summary.trial.capUsd)}) for all your AI apps. Contact{" "}
             <a
               className="underline"

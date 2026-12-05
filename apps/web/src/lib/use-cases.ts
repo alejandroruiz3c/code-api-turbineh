@@ -29,7 +29,7 @@ const stripe = [
 ];
 const ai = env(
   "TURBINEH_AI_TOKEN",
-  "AI calls through the TurbineH gateway — or leave it empty and use your own provider (AI_BASE_URL, AI_API_KEY, AI_MODEL)",
+  "AI calls through the yesAI gateway — or leave it empty and use your own provider (AI_BASE_URL, AI_API_KEY, AI_MODEL)",
 );
 const EXTRA_REQUIREMENTS: Record<string, Requirement[]> = { "ai-agents": [ai], storefront: stripe };
 

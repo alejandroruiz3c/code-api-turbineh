@@ -32,7 +32,7 @@ const NEEDS = [
   "A support assistant that answers from our help centre and escalates to a human",
 ];
 
-/** The API answers a question about TurbineH with `{ kind: "help" }` instead of a plan or a build (ADR-0069). */
+/** The API answers a question about yesAI with `{ kind: "help" }` instead of a plan or a build (ADR-0069). */
 export const helpOf = (data: unknown): ProductHelp | null =>
   data && typeof data === "object" && (data as Partial<ProductHelpResponse>).kind === "help"
     ? ((data as ProductHelpResponse).help ?? null)
@@ -55,7 +55,7 @@ export function FlowWizard({
   const [framework, setFramework] = useState("Next.js");
   const [versions, setVersions] = useState("next 16, node 24, postgres 17");
   const [plan, setPlan] = useState<Plan | null>(null);
-  // ADR-0069: the need was a question about TurbineH; nothing was planned.
+  // ADR-0069: the need was a question about yesAI; nothing was planned.
   const [help, setHelp] = useState<ProductHelp | null>(null);
   const [engineMissing, setEngineMissing] = useState(false);
   const [approved, setApproved] = useState<Record<string, boolean>>({});

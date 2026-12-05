@@ -135,7 +135,7 @@ export function promiseOf(e: Pick<ManifestEntry, "way" | "component" | "label">)
     case "recipe":
       return "implemented by the use case's template";
     case "written":
-      return "no verified component yet — TurbineH writes it and verifies it with the rest (not catalogue-verified)";
+      return "no verified component yet — yesAI writes it and verifies it with the rest (not catalogue-verified)";
     default:
       return "not included";
   }
@@ -289,7 +289,7 @@ export function reconcileManifest(
       reason:
         removed ??
         (e.way === "written"
-          ? "TurbineH could not write code for it that passes the checks"
+          ? "yesAI could not write code for it that passes the checks"
           : "It is not in the delivered package"),
     };
   });

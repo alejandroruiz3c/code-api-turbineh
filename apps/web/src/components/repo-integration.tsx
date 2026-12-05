@@ -75,8 +75,8 @@ export function RepoIntegration({ planId, defaultRepo }: { planId: string; defau
             <>
               <RepoPicker value={repo} onPick={setRepo} />
               <p className="text-xs text-muted">
-                TurbineH adapts the package to the repository&apos;s conventions, commits each step
-                on a new <code>turbineh/…</code> branch, opens a pull request and verifies it inside
+                yesAI adapts the package to the repository&apos;s conventions, commits each step on
+                a new <code>turbineh/…</code> branch, opens a pull request and verifies it inside
                 your project. It is marked ready for review only when every check passes; nothing is
                 merged.
               </p>

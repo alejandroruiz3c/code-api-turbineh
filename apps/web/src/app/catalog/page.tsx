@@ -5,9 +5,9 @@ import { redirect } from "next/navigation";
 import { AddOnList, CatalogTotalsLine, FunctionChips } from "@/components/use-case-areas";
 
 export const metadata: Metadata = {
-  title: "Catalogue · YES IF for Builders",
+  title: "Catalogue · yesAI for Builders",
   description:
-    "Complete flows in the TurbineH catalogue: verified apps to start from, or capabilities added to your project.",
+    "Complete flows in the yesAI catalogue: verified apps to start from, or capabilities added to your project.",
 };
 
 /**

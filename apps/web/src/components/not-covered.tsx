@@ -6,7 +6,7 @@ export const COMPONENTS_ONLY_APPROVAL = "Build verified components only, ";
 
 /**
  * An uncovered request, explained (ADR-0062): what the library doesn't cover yet and why, the priority notice and
- * what TurbineH can do now — with the components-only offer when verified components serve part of it. No hooks of its
+ * what yesAI can do now — with the components-only offer when verified components serve part of it. No hooks of its
  * own: the same on the plan screen, the wizard and a refused flow. The action (approve / build) is passed in; with the
  * flow id, the "Notify me when it's covered" email field (ADR-0074) is shown when no email is on file.
  */

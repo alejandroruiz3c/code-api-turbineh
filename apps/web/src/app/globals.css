@@ -1,23 +1,45 @@
 @import "tailwindcss";
 
-/* TurbineH design tokens (same palette as turbineh.com / YES IF landing). Teal = intelligence, amber = money. */
-@theme {
-  --color-navy: #001a5a;
-  --color-navy-900: #00123f;
-  --color-panel: #0a2a72;
-  --color-panel-2: #123a8c;
-  --color-line: #1f448f;
-  --color-ice: #c0e5ff;
-  --color-ice-2: #e1eaf3;
-  --color-muted: #8fa6d4;
-  --color-cream: #fcf6e4;
-  --color-teal: #34d8c4;
-  --color-amber: #f2b24b;
-  --color-ok: #4fbf7a;
-  --color-bad: #ff7a7a;
+@font-face {
+  font-family: "Geist";
+  src: url("/fonts/Geist-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Geist Serif Square";
+  src: url("/fonts/GeistSerif-Square.woff2") format("woff2");
+  font-display: swap;
+}
 
-  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
-  --font-display: "42dot Sans", var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+/*
+ * yesAI visual system (HEART, light version — same as the yesAI lead-magnet hub): ink #171717, ice #EDF4FF,
+ * white #FFFFFF, blue #1976FE, soft #F3F7FE, muted #5A5F66 · Geist everywhere, Geist Serif Square for big
+ * headlines and numbers · square corners. The token names are the historical ones, remapped to the light palette:
+ * navy = page/on-accent white, navy-900/panel = soft surfaces, ice-2/cream = ink text, teal/amber = blue accent.
+ */
+@theme {
+  --color-navy: #ffffff;
+  --color-navy-900: #f3f7fe;
+  --color-panel: #edf4ff;
+  --color-panel-2: #e3edfd;
+  --color-line: rgba(23, 23, 23, 0.14);
+  --color-ice: #1976fe;
+  --color-ice-2: #171717;
+  --color-muted: #5a5f66;
+  --color-cream: #171717;
+  --color-teal: #1976fe;
+  --color-amber: #1976fe;
+  --color-ok: #137a3a;
+  --color-bad: #c62a1f;
+  --color-ink: #171717;
+  --color-blue: #1976fe;
+  --color-blue-hover: #0f66e6;
+  --color-soft: #f3f7fe;
+  --color-grey: #a3a7ae;
+
+  --font-sans: "Geist", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Geist Serif Square", Georgia, serif;
   --font-mono: var(--font-mono-jb), ui-monospace, SFMono-Regular, Menlo, monospace;
 
   --animate-fade-up: fade-up 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
@@ -43,30 +65,43 @@
   }
 }
 
+/* Square corners everywhere (unlayered, so it wins over the rounded-* utilities). */
+*,
+*::before,
+*::after {
+  border-radius: 0;
+}
 html {
-  background: var(--color-navy);
-  color-scheme: dark;
+  background: #ffffff;
+  color-scheme: light;
 }
 body {
-  background: radial-gradient(1200px 600px at 50% -10%, #0a2a72 0%, var(--color-navy) 60%) fixed;
-  color: var(--color-ice-2);
+  background: #ffffff;
+  color: var(--color-ink);
   font-family: var(--font-sans);
+  letter-spacing: -0.01em;
   -webkit-font-smoothing: antialiased;
 }
 ::selection {
-  background: var(--color-teal);
-  color: var(--color-navy);
+  background: var(--color-blue);
+  color: #ffffff;
 }
-.eyebrow {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  letter-spacing: 0.32em;
-  text-transform: uppercase;
-  color: var(--color-muted);
+:focus-visible {
+  outline: 2px solid var(--color-blue);
+  outline-offset: 2px;
 }
 .display {
   font-family: var(--font-display);
-  letter-spacing: -0.02em;
+  font-weight: 400;
+  letter-spacing: -0.035em;
+}
+@layer components {
+  .eyebrow {
+    font-family: var(--font-sans);
+    font-size: 13px;
+    letter-spacing: 0.02em;
+    color: var(--color-muted);
+  }
 }
 .prose-doc {
   white-space: pre-wrap;

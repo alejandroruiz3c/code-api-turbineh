@@ -15,12 +15,12 @@ export function htmlPage(
   status = 200,
 ): Response {
   const body = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex"><title>${esc(title)} · YES IF for Builders</title>
-<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b1626;color:#dfe9f5;font:15px/1.6 system-ui,sans-serif}
-main{max-width:520px;padding:32px;border:1px solid #23344d;border-radius:16px;background:#101e33}
-h1{font-size:20px;color:#f6efe2;margin:0 0 12px}code{color:#3ccfbf;font-size:18px;letter-spacing:.08em}
-button{margin-top:16px;border:0;border-radius:999px;background:#f2a93b;color:#0b1626;font-weight:600;padding:10px 22px;font-size:15px;cursor:pointer}
-p{margin:8px 0}.muted{color:#8aa0bb;font-size:13px}</style></head>
+<meta name="robots" content="noindex"><title>${esc(title)} · yesAI for Builders</title>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#fff;color:#171717;font:15px/1.6 system-ui,sans-serif}
+main{max-width:520px;padding:32px;border:1px solid rgba(23,23,23,.14);background:#f3f7fe}
+h1{font-size:22px;font-weight:500;color:#171717;margin:0 0 12px}code{color:#1976fe;font-size:18px;letter-spacing:.08em}
+button{margin-top:16px;border:0;background:#1976fe;color:#fff;font-weight:500;padding:10px 22px;font-size:15px;cursor:pointer}
+button:hover{background:#0f66e6}p{margin:8px 0}.muted{color:#5a5f66;font-size:13px}</style></head>
 <body><main><h1>${esc(title)}</h1>${paragraphs.map((p) => `<p>${p.startsWith("~") ? `<span class="muted">${esc(p.slice(1))}</span>` : esc(p).replace(/`([^`]+)`/g, "<code>$1</code>")}</p>`).join("")}
 ${
   form
