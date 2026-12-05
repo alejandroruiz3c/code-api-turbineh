@@ -5,7 +5,6 @@ import {
   ACCESS_COOKIE,
   cookieSecret,
   newWorkspaceId,
-  safeEqual,
   signAccessCookie,
   verifyAccessCookie,
 } from "@/server/access-token";
@@ -19,23 +18,21 @@ const safeNext = (v: FormDataEntryValue | null) =>
   typeof v === "string" && /^\/(?![/\\])[\w\-/?=&%.]*$/.test(v) && v.length <= 300 ? v : "/";
 
 /**
- * POST /api/access — invitation token + email → signed workspace cookie (30 days). The token itself is never stored;
- * the email becomes the workspace's contact email (ADR-0074), used to tell the person when something they asked for
+ * POST /api/access — email → signed workspace cookie (30 days). Free access (ADR-0077): no invitation token is asked
+ * anymore; per-workspace and per-IP quotas still cap usage. The email becomes the workspace's contact email (ADR-0074), used to tell the person when something they asked for
  * that the library doesn't cover yet becomes available.
  */
 export async function POST(req: Request): Promise<Response> {
   const form = await req.formData();
-  const token = String(form.get("token") ?? "").trim();
   const rawEmail = String(form.get("email") ?? "").slice(0, 300);
   const email = normalizeEmail(rawEmail);
   const next = safeNext(form.get("next"));
-  // Never the token nor the email in the URL (logs, history): only which field was wrong.
-  const back = (error: "token" | "email") =>
+  // Never the email in the URL (logs, history): only which field was wrong.
+  const back = (error: "email") =>
     Response.redirect(
       new URL(`/access?error=${error}&next=${encodeURIComponent(next)}`, req.url),
       303,
     );
-  if (!token || !safeEqual(token, env.PRODUCT_ACCESS_TOKEN)) return back("token");
   if (!email) return back("email");
   const secret = cookieSecret(env.PRODUCT_ACCESS_TOKEN, env.BETTER_AUTH_SECRET);
   const jar = await cookies();

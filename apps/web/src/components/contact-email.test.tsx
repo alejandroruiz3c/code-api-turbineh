@@ -14,7 +14,7 @@ const text = (html: string) =>
     .replace(/&amp;/g, "&");
 
 describe("/access", () => {
-  it("asks for the token and a required email, with its purpose", async () => {
+  it("asks only for a required email, with its purpose — no invitation token (ADR-0077)", async () => {
     const html = renderToStaticMarkup(await AccessPage({ searchParams: Promise.resolve({}) }));
     expect(html).toMatch(/<input[^>]*name="email"[^>]*>/);
     const email = html.match(/<input[^>]*name="email"[^>]*>/)?.[0] ?? "";
@@ -22,6 +22,8 @@ describe("/access", () => {
     expect(email).toContain("required");
     expect(text(html)).toContain(EMAIL_PURPOSE);
     expect(html).not.toContain('role="alert"');
+    expect(html).not.toContain('name="token"');
+    expect(text(html)).not.toMatch(/waitlist|invitation token/i);
   });
 
   it("names the field that was wrong", async () => {
@@ -30,10 +32,6 @@ describe("/access", () => {
     );
     expect(bad).toContain("Enter a valid email address.");
     expect(bad).not.toContain("That token is not valid");
-    const token = text(
-      renderToStaticMarkup(await AccessPage({ searchParams: Promise.resolve({ error: "token" }) })),
-    );
-    expect(token).toContain("That token is not valid");
   });
 });
 

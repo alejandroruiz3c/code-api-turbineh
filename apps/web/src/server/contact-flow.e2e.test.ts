@@ -115,7 +115,7 @@ describe.skipIf(!url)("contact email end to end (ADR-0074)", () => {
       contact_email?: string;
     };
 
-  it("/access: the token and a valid email are both required; the email is stored for the workspace", async () => {
+  it("/access: only a valid email is required (no token, ADR-0077); the email is stored for the workspace", async () => {
     jar.clear();
     const bad = await access.POST(
       form({ token: TOKEN, email: "not-an-email", next: "/flows/new" }),
@@ -125,10 +125,8 @@ describe.skipIf(!url)("contact email end to end (ADR-0074)", () => {
       "https://software.example/access?error=email&next=%2Fflows%2Fnew",
     );
     expect(jar.size).toBe(0);
-    const wrong = await access.POST(form({ token: "nope", email: "person@example.com" }));
-    expect(wrong.headers.get("location")).toContain("error=token");
-    // Neither the token nor the email ever goes into the redirect URL.
-    expect(wrong.headers.get("location")).not.toContain("person");
+    // The email never goes into the redirect URL.
+    expect(bad.headers.get("location")).not.toContain("not-an-email");
 
     const ok = await access.POST(
       form({ token: TOKEN, email: " Person@Example.com ", next: "/flows/new" }),
