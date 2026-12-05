@@ -33,7 +33,7 @@ export async function GET(req: Request): Promise<Response> {
     if (r.viaTicket)
       return htmlPage("GitHub connected", [
         `Connected as ${r.login}${r.privateRepos ? " (public and private repositories)" : " (public repositories)"}.`,
-        "Return to your terminal: turbineh continues on its own.",
+        "Return to your terminal: the CLI continues on its own.",
       ]);
     return back(r.returnTo, "connected");
   }

@@ -9,7 +9,7 @@ import { db } from "@/server/db";
 import { confirmDemandLater } from "@/server/demand-email";
 import { buildResponse } from "@/server/flow-response";
 
-export const metadata: Metadata = { title: "Flow · YES IF for Builders" };
+export const metadata: Metadata = { title: "Flow · yesAI for Builders" };
 
 const UUID = /^[0-9a-f-]{36}$/;
 const ENGINE_ID = /^[A-Za-z0-9_-]{4,80}$/;

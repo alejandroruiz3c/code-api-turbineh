@@ -90,6 +90,12 @@ describe("proxy (ADR-0030 gate)", () => {
       expect(matcher.test(p), p).toBe(false);
     expect(matcher.test("/flows/new")).toBe(true);
   });
+
+  it("serves the brand fonts without access, so /access renders in Geist", () => {
+    const matcher = new RegExp(`^${config.matcher[0] ?? ""}$`);
+    for (const p of ["/fonts/Geist-Variable.woff2", "/fonts/GeistSerif-Square.woff2"])
+      expect(matcher.test(p), p).toBe(false);
+  });
 });
 
 describe("v1Guard (audit I-6, I-7)", () => {

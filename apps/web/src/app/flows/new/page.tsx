@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import { FlowWizard } from "@/components/flow-wizard";
 
-export const metadata: Metadata = { title: "New flow · YES IF for Builders" };
+export const metadata: Metadata = { title: "New flow · yesAI for Builders" };
 
 export default async function NewFlowPage({
   searchParams,

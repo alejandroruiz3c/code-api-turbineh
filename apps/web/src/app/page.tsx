@@ -48,16 +48,16 @@ export default async function Home() {
   const s = summarize(items);
   return (
     <main className="mx-auto max-w-6xl px-6 pt-10">
-      <p className="eyebrow animate-fade-up">YES IF for Builders</p>
+      <p className="eyebrow animate-fade-up">yesAI for Builders</p>
       <h1 className="display animate-fade-up mt-4 max-w-3xl text-4xl font-bold text-cream sm:text-5xl">
         Secured software flows.
         <br />
         <span className="text-ice">Verified before you get them.</span>
       </h1>
       <p className="animate-fade-up mt-4 max-w-2xl text-muted">
-        YES IF for Builders is TurbineH&apos;s library of verified software capabilities, for people
-        and coding agents. Go from “I need this capability” to “it's integrated and verified”. Built
-        on audited components that already work — only the glue is written for you.
+        yesAI for Builders is a library of verified software capabilities, for people and coding
+        agents. Go from “I need this capability” to “it's integrated and verified”. Built on audited
+        components that already work — only the glue is written for you.
       </p>
       <p data-testid="supported-stack" className="animate-fade-up mt-3 text-sm text-ice-2">
         Supported stack:{" "}
@@ -151,7 +151,7 @@ export default async function Home() {
           Into your existing repository, as a verified pull request
         </h2>
         <p className="mt-2 max-w-3xl text-sm text-muted">
-          Connect GitHub and pick a repository: TurbineH adapts the package to your conventions,
+          Connect GitHub and pick a repository: yesAI adapts the package to your conventions,
           commits on a new <code className="text-ice-2">turbineh/…</code> branch, opens a pull
           request and verifies it inside your project. It never merges — you review and merge.
           Undoing it is one commit to revert; your later work stays.{" "}
@@ -185,7 +185,7 @@ export default async function Home() {
         <div className="rounded-xl border border-line bg-panel/30 p-5">
           <h2 className="eyebrow text-teal">This hosted service</h2>
           <p className="mt-2 text-muted">
-            software.turbineh.com is an invitation beta with an access token, free during the beta.
+            software.yesai.pro is an invitation beta with an access token, free during the beta.
             Production decision and orchestration engines run here and are not part of the open
             library.
           </p>
@@ -193,9 +193,9 @@ export default async function Home() {
         <div className="rounded-xl border border-line bg-panel/30 p-5">
           <h2 className="eyebrow text-teal">AI in your apps</h2>
           <p className="mt-2 text-muted">
-            Your choice: the TurbineH gateway with the app&apos;s token (a trial balance included)
-            or your own OpenAI-compatible provider. Orchestration, infrastructure and inference
-            beyond the trial are on quote.
+            Your choice: the yesAI gateway with the app&apos;s token (a trial balance included) or
+            your own OpenAI-compatible provider. Orchestration, infrastructure and inference beyond
+            the trial are on quote.
           </p>
         </div>
       </section>

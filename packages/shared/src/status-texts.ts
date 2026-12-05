@@ -47,7 +47,7 @@ export function verdictLabel(v: VerdictInput): string {
 export function verdictMeaning(v: VerdictInput): string {
   if (v.total <= 0)
     return v.gateOk
-      ? "Every build check passed in the TurbineH sandbox."
+      ? "Every build check passed in the yesAI sandbox."
       : "Not every build check passed.";
   const open = v.total - Math.min(v.met, v.total);
   const functional =
@@ -55,7 +55,7 @@ export function verdictMeaning(v: VerdictInput): string {
       ? `every one of the ${v.total} requirement(s) is proven by a passing test`
       : `${v.met} of ${v.total} requirement(s) proven by a passing test; ${open} not met yet`;
   return v.gateOk
-    ? `Build checks passed in the TurbineH sandbox; ${functional}.`
+    ? `Build checks passed in the yesAI sandbox; ${functional}.`
     : `Not every build check passed; ${functional}.`;
 }
 
@@ -83,8 +83,8 @@ export const STATE_TEXT: Record<FlowState, { label: string; hint: string; line: 
   },
   verified: {
     label: "Checks passed",
-    hint: "Every build check passed in the TurbineH sandbox; requirements met are counted apart (functional coverage)",
-    line: "build checks passed in the TurbineH sandbox (see functional coverage)",
+    hint: "Every build check passed in the yesAI sandbox; requirements met are counted apart (functional coverage)",
+    line: "build checks passed in the yesAI sandbox (see functional coverage)",
   },
   integrated: {
     label: "Integrated",

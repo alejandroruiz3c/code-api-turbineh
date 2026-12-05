@@ -9,14 +9,14 @@ import { Disclosure } from "../../components/disclosure";
 import { STATE_LABEL } from "../../components/ui";
 
 export const metadata: Metadata = {
-  title: "How to use · YES IF for Builders",
+  title: "How to use · yesAI for Builders",
   description:
-    "Three ways to use YES IF for Builders by TurbineH: the web app for people, the CLI and MCP server for coding agents, and the API for any client app.",
+    "Three ways to use yesAI for Builders: the web app for people, the CLI and MCP server for coding agents, and the API for any client app.",
 };
 
-const SITE = "https://software.turbineh.com";
+const SITE = "https://software.yesai.pro";
 
-/** The 11 checks every package passes in the TurbineH sandbox (packages/verifier StepName), labelled by the engine. */
+/** The 11 checks every package passes in the yesAI sandbox (packages/verifier StepName), labelled by the engine. */
 const CHECKS = [
   "install",
   "migrations",
@@ -141,7 +141,7 @@ const ENDPOINTS: [method: string, path: string, what: string][] = [
   [
     "POST",
     "/v1/plans",
-    "Plan a need against your stack; generate: true continues on its own; components: [ids] for explicit components. Uncovered use case: a components-only offer (plan with scope.status components_only and offer; approve with generate) or, with nothing to offer, 422 use_case_not_covered with explanation. notify_email: where to tell the person when it is covered (default: the workspace's email) A question about TurbineH ('what can you do?') answers kind: 'help' with the use cases and example requests; nothing is planned.",
+    "Plan a need against your stack; generate: true continues on its own; components: [ids] for explicit components. Uncovered use case: a components-only offer (plan with scope.status components_only and offer; approve with generate) or, with nothing to offer, 422 use_case_not_covered with explanation. notify_email: where to tell the person when it is covered (default: the workspace's email) A question about yesAI ('what can you do?') answers kind: 'help' with the use cases and example requests; nothing is planned.",
   ],
   ["GET", "/v1/plans/{id}", "State and result: what works, what needs configuration, checks"],
   ["POST", "/v1/plans/{id}/generate", 'Generate and verify; { "approve": true } after a decision'],
@@ -250,9 +250,7 @@ export default function UsePage() {
   return (
     <main className="mx-auto max-w-4xl px-6 pt-8">
       <p className="eyebrow">How to use</p>
-      <h1 className="display mt-2 text-3xl font-semibold text-cream">
-        YES IF for Builders by TurbineH
-      </h1>
+      <h1 className="display mt-2 text-3xl font-semibold text-cream">yesAI for Builders</h1>
       <p className="mt-3 max-w-3xl text-sm text-muted">
         One engine — understand intent → orchestrate decisions → execute tasks — reached three ways:
         the web app for people, the CLI and MCP server for coding agents, and the API for any app.
@@ -264,7 +262,7 @@ export default function UsePage() {
       >
         <p className="font-semibold text-cream">Only what the library covers</p>
         <p className="mt-1 text-ice-2">
-          TurbineH builds the use cases and components in the{" "}
+          yesAI builds the use cases and components in the{" "}
           <Link href="/catalog" className="text-teal underline">
             Catalogue
           </Link>
@@ -342,7 +340,7 @@ export default function UsePage() {
             </li>
             <li>
               <span className="text-cream">Pull request:</span> choose “Connect GitHub”, pick a
-              repository, and TurbineH adapts the package to your conventions, commits on a new{" "}
+              repository, and yesAI adapts the package to your conventions, commits on a new{" "}
               <Code>turbineh/…</Code> branch, opens a pull request and verifies it inside your
               project. It never merges.
             </li>
@@ -367,7 +365,7 @@ export default function UsePage() {
               ["Working code", "A runnable app or capability, with sample data and tests."],
               [
                 "Verification results",
-                `The 11 checks in the TurbineH sandbox: ${CHECKS.map(checkLabel).join(" · ")}.`,
+                `The 11 checks in the yesAI sandbox: ${CHECKS.map(checkLabel).join(" · ")}.`,
               ],
               [
                 "AGENTS.md and turbineh.json",
@@ -441,7 +439,7 @@ export default function UsePage() {
                   detected stack.
                 </li>
                 <li>
-                  An instructions block (when to use TurbineH, the one command, exit codes) in{" "}
+                  An instructions block (when to use yesAI, the one command, exit codes) in{" "}
                   <Code>CLAUDE.md</Code> for Claude Code and in <Code>AGENTS.md</Code> for Codex,
                   Cursor and any other agent. Without <Code>--agent</Code>, <Code>--yes</Code>{" "}
                   writes it to the instructions file the project already has, or creates{" "}
@@ -482,7 +480,7 @@ export default function UsePage() {
                 ).
               </p>
               <p className="mt-3 text-sm text-ice-2">
-                <Code>verify --full</Code> runs the same security and policy checks as the TurbineH
+                <Code>verify --full</Code> runs the same security and policy checks as the yesAI
                 gate, with the same pinned versions: secret scan, our static rules, known
                 vulnerabilities and the licence policy, plus typecheck, lint and unit tests. Each
                 finding has its file and line, a security, policy or quality label and the fix; with{" "}

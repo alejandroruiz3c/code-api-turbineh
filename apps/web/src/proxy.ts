@@ -126,7 +126,7 @@ export async function proxy(req: NextRequest) {
 export const config = {
   // /v1 only for the API guard (v1Guard; route handlers authenticate). Everything else except the access page, health, OAuth callbacks, GitHub connect (own checks), the CLI installer and static files.
   matcher: [
-    "/((?!access|api/access|api/auth|api/github/|v1/|health|install\\.sh|cli/|_next/|icon|favicon|opengraph-image|robots\\.txt).*)",
+    "/((?!access|api/access|api/auth|api/github/|v1/|health|install\\.sh|cli/|fonts/|_next/|icon|favicon|opengraph-image|robots\\.txt).*)",
     "/v1/:path*",
   ],
 };

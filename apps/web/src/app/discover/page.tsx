@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Discover } from "@/components/discover";
 
-export const metadata: Metadata = { title: "Discover · YES IF for Builders" };
+export const metadata: Metadata = { title: "Discover · yesAI for Builders" };
 
 export default async function DiscoverPage({
   searchParams,

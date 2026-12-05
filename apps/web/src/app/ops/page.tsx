@@ -9,7 +9,7 @@ import { getStaff } from "@/server/staff";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
-  title: "Operations — CODE-API-TURBINEH",
+  title: "Operations — yesAI",
   robots: { index: false },
 };
 
@@ -20,24 +20,24 @@ function Card({ label, value, hint }: { label: string; value: string; hint?: str
   return (
     <div className="rounded-xl border border-line bg-panel p-4">
       <p className="text-xs text-muted">{label}</p>
-      <p className="mt-1 text-2xl font-semibold text-white">{value}</p>
+      <p className="mt-1 text-2xl font-semibold text-cream">{value}</p>
       {hint ? <p className="mt-1 text-xs text-muted">{hint}</p> : null}
     </div>
   );
 }
 
-/** Internal operations panel (PLAN §9): TurbineH staff only — clients get a 404 and never see cost data. */
+/** Internal operations panel (PLAN §9): yesAI staff only — clients get a 404 and never see cost data. */
 export default async function OpsPage() {
   if (!(await getStaff())) notFound();
   const [s, ai] = await Promise.all([opsSnapshot(db), aiUsageByApp(db)]);
   return (
     <main className="mx-auto max-w-5xl px-6 py-16">
       <p className="eyebrow">Internal · staff only</p>
-      <h1 className="mt-2 text-3xl font-semibold text-white">Operations</h1>
+      <h1 className="mt-2 text-3xl font-semibold text-cream">Operations</h1>
       <p className="mt-2 text-sm text-muted">
         Live from the production database. Refresh to update.{" "}
         <Link href="/ops/report" className="text-ice-2 underline">
-          Usage by account (YES IF library + Intelligence Orchestration) →
+          Usage by account (yesAI library + Intelligence Orchestration) →
         </Link>
       </p>
 
@@ -75,7 +75,7 @@ export default async function OpsPage() {
       </section>
 
       <section className="mt-10">
-        <h2 className="text-lg font-semibold text-white">By worker · 24 h</h2>
+        <h2 className="text-lg font-semibold text-cream">By worker · 24 h</h2>
         <table className="mt-3 w-full text-left text-sm">
           <thead className="text-xs text-muted">
             <tr>
@@ -99,7 +99,7 @@ export default async function OpsPage() {
       </section>
 
       <section className="mt-10">
-        <h2 className="text-lg font-semibold text-white">AI gateway usage · 7 d</h2>
+        <h2 className="text-lg font-semibold text-cream">AI gateway usage · 7 d</h2>
         {ai.length === 0 ? (
           <p className="mt-2 text-sm text-muted">No AI usage yet.</p>
         ) : (
@@ -135,7 +135,7 @@ export default async function OpsPage() {
       </section>
 
       <section className="mt-10">
-        <h2 className="text-lg font-semibold text-white">Recent failures · 24 h</h2>
+        <h2 className="text-lg font-semibold text-cream">Recent failures · 24 h</h2>
         {s.recentFailures.length === 0 ? (
           <p className="mt-2 text-sm text-muted">None.</p>
         ) : (

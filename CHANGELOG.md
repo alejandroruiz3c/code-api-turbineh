@@ -4,6 +4,15 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+### Changed
+
+- The web app (software.yesai.pro) uses the yesAI visual system (HEART, light version, same as the yesAI lead-magnet
+  hub): white background, ink #171717 text, blue #1976FE accents and buttons, soft #F3F7FE panels, Geist and Geist
+  Serif Square (served from `apps/web/public/fonts`, outside the access gate), square corners. The Tailwind tokens keep
+  their names and are remapped centrally in `globals.css`. User-visible text says yesAI ("yesAI for Builders"), the
+  logo is the yesAI mark, and links point to software.yesai.pro. CLI commands, package names, env vars, headers,
+  cookies and API routes are unchanged.
+
 ### Added
 
 - The home and the catalogue show what each area builds, from the catalogue (ADR-0076): a "What you can build"

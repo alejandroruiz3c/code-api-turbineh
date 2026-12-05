@@ -9,7 +9,7 @@ import { getStaff } from "@/server/staff";
 export const dynamic = "force-dynamic";
 export const maxDuration = 60;
 export const metadata: Metadata = {
-  title: "Usage by account — CODE-API-TURBINEH",
+  title: "Usage by account — yesAI",
   robots: { index: false },
 };
 
@@ -343,7 +343,7 @@ function Kpi({
   return (
     <div className="rounded-xl border border-line bg-panel p-4">
       <p className="text-xs text-muted">{label}</p>
-      <p className="mt-1 text-2xl font-semibold text-white">{money ? usd(now) : int(now)}</p>
+      <p className="mt-1 text-2xl font-semibold text-cream">{money ? usd(now) : int(now)}</p>
       <p className="mt-1 text-xs text-muted">
         <Delta now={now} before={before} money={money} /> vs {money ? usd(before) : int(before)}
         {hint ? ` · ${hint}` : ""}
@@ -423,8 +423,8 @@ const SENT: Record<string, string> = {
 };
 
 /**
- * Owner usage report across products (ADR-0061): YES IF library and Intelligence Orchestration per account, the
- * combined per-person view, this week vs the previous one, CSV and "email me now". TurbineH staff only (404 otherwise).
+ * Owner usage report across products (ADR-0061): yesAI library and Intelligence Orchestration per account, the
+ * combined per-person view, this week vs the previous one, CSV and "email me now". yesAI staff only (404 otherwise).
  */
 export default async function OwnerReportPage({ searchParams }: { searchParams: Promise<Search> }) {
   if (!(await getStaff())) notFound();
@@ -446,7 +446,7 @@ export default async function OwnerReportPage({ searchParams }: { searchParams: 
     return (
       <Link
         href={`/ops/report?${q.toString()}`}
-        className={`rounded-full border px-4 py-1.5 text-sm ${view === v ? "border-teal bg-teal/10 text-white" : "border-line text-muted hover:text-ice-2"}`}
+        className={`rounded-full border px-4 py-1.5 text-sm ${view === v ? "border-teal bg-teal/10 text-cream" : "border-line text-muted hover:text-ice-2"}`}
       >
         {label} <span className="text-xs text-muted">{count}</span>
       </Link>
@@ -458,7 +458,7 @@ export default async function OwnerReportPage({ searchParams }: { searchParams: 
     return (
       <Link
         href={`/ops/report?${q.toString()}`}
-        className={`text-sm ${days === d ? "text-white underline" : "text-muted hover:text-ice-2"}`}
+        className={`text-sm ${days === d ? "text-cream underline" : "text-muted hover:text-ice-2"}`}
       >
         {label}
       </Link>
@@ -474,9 +474,9 @@ export default async function OwnerReportPage({ searchParams }: { searchParams: 
   return (
     <main className="mx-auto max-w-7xl px-6 py-16">
       <p className="eyebrow">Internal · staff only</p>
-      <h1 className="mt-2 text-3xl font-semibold text-white">Usage by account</h1>
+      <h1 className="mt-2 text-3xl font-semibold text-cream">Usage by account</h1>
       <p className="mt-2 text-sm text-muted">
-        YES IF library and Intelligence Orchestration, live from the database. Last 7 days vs the 7
+        yesAI library and Intelligence Orchestration, live from the database. Last 7 days vs the 7
         days before; tables{" "}
         {report.window.since ? `since ${day(report.window.since)}` : "since the beginning"}.{" "}
         <Link href="/ops" className="text-ice-2 underline">
@@ -491,7 +491,7 @@ export default async function OwnerReportPage({ searchParams }: { searchParams: 
         </p>
       ) : null}
 
-      <h2 className="mt-8 text-lg font-semibold text-white">YES IF library · last 7 days</h2>
+      <h2 className="mt-8 text-lg font-semibold text-cream">yesAI library · last 7 days</h2>
       <section className="mt-3 grid grid-cols-2 gap-3 md:grid-cols-5">
         <Kpi
           label="New accounts"
@@ -525,7 +525,7 @@ export default async function OwnerReportPage({ searchParams }: { searchParams: 
         />
       </section>
 
-      <h2 className="mt-8 text-lg font-semibold text-white">
+      <h2 className="mt-8 text-lg font-semibold text-cream">
         Intelligence Orchestration · last 7 days
       </h2>
       <section className="mt-3 grid grid-cols-2 gap-3 md:grid-cols-5">
@@ -559,7 +559,7 @@ export default async function OwnerReportPage({ searchParams }: { searchParams: 
 
       <section className="mt-10 flex flex-wrap items-center gap-3">
         {tab("people", "People (both products)", report.people.length)}
-        {tab("library", "YES IF library", report.library.rows.length)}
+        {tab("library", "yesAI library", report.library.rows.length)}
         {tab("orchestration", "Intelligence Orchestration", report.orchestration.rows.length)}
         <span className="mx-2 h-5 w-px bg-line" />
         {range(0, "All time")}

@@ -373,7 +373,7 @@ export function FlowView({
                         : d.way === "recipe"
                           ? "implemented by the use case's template"
                           : d.way === "written"
-                            ? "no verified component — TurbineH writes it (not catalogue-verified)"
+                            ? "no verified component — yesAI writes it (not catalogue-verified)"
                             : `not included — ${d.reason ?? ""}`}
                     </p>
                     <p className="mt-1 text-muted">
@@ -570,7 +570,7 @@ function NotVerifiedPanel({ delivery }: { delivery: NonNullable<BuildResult["del
   return (
     <Panel title={delivery.label}>
       <p className="text-sm text-ice-2">
-        The package is delivered so you or your coding agent can continue, but the TurbineH gate did
+        The package is delivered so you or your coding agent can continue, but the yesAI gate did
         not pass: it is <strong className="text-bad">not verified</strong>. Fix the failure below
         first — AGENTS.md and turbineh.json in the package say the same.
       </p>

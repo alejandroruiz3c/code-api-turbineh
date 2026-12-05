@@ -53,7 +53,7 @@ export async function GET(req: Request): Promise<Response> {
       [
         `Your terminal shows the code \`${t.code}\`. Continue only if it matches and you started this with turbineh connect github.`,
         t.privateRepos
-          ? "Access requested: public and private repositories (GitHub scope repo), so TurbineH can open pull requests on private repositories you choose."
+          ? "Access requested: public and private repositories (GitHub scope repo), so yesAI can open pull requests on private repositories you choose."
           : "Access requested: public repositories only (GitHub scope public_repo).",
         "~Nothing is changed in your repositories until you ask for an integration; you can disconnect at any time with turbineh disconnect github.",
       ],
