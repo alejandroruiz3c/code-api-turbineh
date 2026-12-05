@@ -108,9 +108,10 @@ describe("POST /api/access (ADR-0074)", () => {
     expect(contacts.size).toBe(0);
   });
 
-  it("checks the token first and keeps both out of the URL", async () => {
-    const r = await access.POST(form({ token: "wrong", email: "person@example.com" }));
-    expect(r.headers.get("location")).toBe("https://software.example/access?error=token&next=%2F");
+  it("needs no invitation token (ADR-0077): an email alone lets the person in", async () => {
+    const r = await access.POST(form({ email: "person@example.com" }));
+    expect(r.headers.get("location")).toBe("https://software.example/");
+    expect(r.headers.get("location")).not.toContain("person");
   });
 
   it("lets the person in and stores the email for the new workspace", async () => {
