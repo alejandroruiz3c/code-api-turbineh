@@ -80,7 +80,7 @@ const step = {
   timeoutMs: 20_000,
 };
 const MESSAGE =
-  "You've reached the trial limit of the TurbineH orchestration ($2). Contact alex.ruiz@turbineh.com to continue.";
+  "You've reached the trial limit of the TurbineH orchestration ($2). Contact alex.ruiz@yesai.pro to continue.";
 
 describe("trial cap per TurbineH account (ADR-0053)", () => {
   it("below the cap: the call goes through and its cost is added to the account", async () => {

@@ -17,7 +17,7 @@ const env = readEnv();
 const db = getPool(env.DATABASE_URL);
 const opts = {
   cacheDir: join(process.cwd(), ".cache"),
-  userAgent: "code-api-turbineh-ingest (alex.ruiz@turbineh.com)",
+  userAgent: "code-api-turbineh-ingest (alex.ruiz@yesai.pro)",
 };
 
 async function upsert(rows: EcosystemsPackage[]): Promise<number> {

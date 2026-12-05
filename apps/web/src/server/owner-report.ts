@@ -20,7 +20,7 @@ export function buildOwnerReport(window: Partial<ReportWindow> = {}): Promise<Ow
   });
 }
 
-/** OWNER_REPORT_EMAIL, else ORCHESTRATION_REPORT_EMAIL, else alex.ruiz@turbineh.com. */
+/** OWNER_REPORT_EMAIL, else ORCHESTRATION_REPORT_EMAIL, else alex.ruiz@yesai.pro. */
 export const ownerReportRecipient = () =>
   (env.OWNER_REPORT_EMAIL || env.ORCHESTRATION_REPORT_EMAIL || DEFAULT_OWNER_REPORT_EMAIL).trim();
 

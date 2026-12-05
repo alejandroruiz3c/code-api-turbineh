@@ -5,7 +5,7 @@
 - Date: 2026-10-15
 - Context: two owner requests.
   1. **Trial cap.** "For every user of our inference orchestration component, cap spend at $2; when the limit is
-     reached, tell them they reached the trial limit and to contact alex.ruiz@turbineh.com." The gateway had per-app
+     reached, tell them they reached the trial limit and to contact alex.ruiz@yesai.pro." The gateway had per-app
      tokens with a daily token quota, but no spend tracking per TurbineH account.
   2. **IP boundary.** The repository is public, and the library is open — except TurbineH's orchestration (its AI
      structure on top of the decider), which is the paid offer. Until now the whole orchestration ran inside every
@@ -26,7 +26,7 @@
   documented range [est.], embeddings at a rounded-up estimate. Internal only; never shown as a price list.
 - Pre-check before any upstream call: when spend ≥ cap, HTTP **402** `application/problem+json` with
   `code: "trial_limit_reached"` and the message _"You've reached the trial limit of the TurbineH orchestration ($2).
-  Contact alex.ruiz@turbineh.com to continue."_ (title and detail). The call that crosses the cap is answered;
+  Contact alex.ruiz@yesai.pro to continue."_ (title and detail). The call that crosses the cap is answered;
   the next one is refused. Concurrent calls at the edge can overshoot by at most the calls in flight (accepted).
 - `AI_TRIAL_CAP_USD` (default 2; 0 = no cap). Internal owners (`AI_TRIAL_EXEMPT_OWNERS` plus `OPS_OWNER_IDS`: smoke and
   benchmark keys) are not capped; their spend is still recorded.

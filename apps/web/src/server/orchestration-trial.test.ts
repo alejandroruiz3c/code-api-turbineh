@@ -82,7 +82,7 @@ describe("POST /v1/ai/trial-signups (ADR-0059)", () => {
       trialUsd: 2,
       remainingUsd: 2,
       existing: false,
-      contact: "alex.ruiz@turbineh.com",
+      contact: "alex.ruiz@yesai.pro",
     });
     expect(provisioned[0]).toMatchObject({
       email: "ada.lovelace@example.com",

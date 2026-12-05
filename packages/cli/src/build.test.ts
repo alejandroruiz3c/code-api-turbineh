@@ -240,7 +240,7 @@ describe("turbineh build — empty folder → complete application", () => {
     expect(claude).toContain("turbineh build");
     expect(readFileSync(join(cwd, ".gitignore"), "utf8")).toMatch(/\.turbineh\/project\.json/);
     expect(git("log", "--format=%an|%s")).toMatch(
-      /^TurbineH\|feat: Northwind Coffee — verified TurbineH package/,
+      /^yesAI\|feat: Northwind Coffee — verified TurbineH package/,
     );
     expect(git("status", "--porcelain")).toBe("");
 

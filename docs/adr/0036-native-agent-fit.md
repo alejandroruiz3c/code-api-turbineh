@@ -25,7 +25,7 @@
   (`GET /v1/plans/{id}/package?format=app`): existing files are never overwritten — `CLAUDE.md`/`AGENTS.md` get the
   package's guide first and keep what was there, `.gitignore` is unioned, anything else keeps the user's version and
   the package's is written next to it as `<name>.turbineh.<ext>`. Another kind of project (Python, Go…) is refused.
-- **Commit.** One commit, with the user's git identity or, when none is set, `TurbineH <noreply@turbineh.com>` (the
+- **Commit.** One commit, with the user's git identity or, when none is set, `TurbineH <alex.ruiz@yesai.pro>` (the
   summary says which). ADR-0031 still holds: in an existing project TurbineH never commits on the default branch
   (`main`/`master`/`trunk`/`develop` → new branch `turbineh/<slug>-<id8>`); on a feature branch it commits there.
 - **Summary** (human and `--json`): files added/modified/kept, gate steps, criteria met/open with the test that proves

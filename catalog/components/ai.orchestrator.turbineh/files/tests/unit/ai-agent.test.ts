@@ -272,7 +272,7 @@ describe("runAgent (tool-calling runtime, TurbineH client)", () => {
     process.env.TURBINEH_AI_TOKEN = "tbh_ai_test";
     delete process.env.AI_BASE_URL;
     const message =
-      "You've reached the trial limit of the TurbineH orchestration ($2). Contact alex.ruiz@turbineh.com to continue.";
+      "You've reached the trial limit of the TurbineH orchestration ($2). Contact alex.ruiz@yesai.pro to continue.";
     let attempts = 0;
     globalThis.fetch = (async () => {
       attempts++;

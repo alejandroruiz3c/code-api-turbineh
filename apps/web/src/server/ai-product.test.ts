@@ -103,7 +103,7 @@ const post = (body: unknown, token = "tbh_ai_trial") =>
     body: JSON.stringify(body),
   });
 const MESSAGE =
-  "You've reached the trial limit of the TurbineH orchestration ($2). Contact alex.ruiz@turbineh.com to continue.";
+  "You've reached the trial limit of the TurbineH orchestration ($2). Contact alex.ruiz@yesai.pro to continue.";
 
 describe("OpenAI-compatible chat with orchestrated routing (ADR-0059)", () => {
   const convo = {

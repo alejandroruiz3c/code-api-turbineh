@@ -244,7 +244,7 @@ export const problem = (status: number, title: string, extra: Record<string, unk
   );
 
 /** Where accounts that reached the trial cap are sent (ADR-0053). */
-export const TRIAL_CONTACT = "alex.ruiz@turbineh.com";
+export const TRIAL_CONTACT = "alex.ruiz@yesai.pro";
 export const TRIAL_LIMIT_CODE = "trial_limit_reached";
 
 const usd = (n: number) => (Number.isInteger(n) ? String(n) : n.toFixed(2));

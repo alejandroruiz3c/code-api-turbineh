@@ -29,7 +29,7 @@ const sendOwnerReport = vi.fn<(...args: unknown[]) => Promise<unknown>>(async ()
 }));
 const weeklyReportDue = vi.fn(() => true);
 vi.mock("@turbineh/db", () => ({
-  DEFAULT_OWNER_REPORT_EMAIL: "alex.ruiz@turbineh.com",
+  DEFAULT_OWNER_REPORT_EMAIL: "alex.ruiz@yesai.pro",
   ownerUsageReport,
   sendOwnerReport,
   weeklyReportDue,
@@ -181,7 +181,7 @@ describe("GET /v1/cron/owner-report (Vercel Cron)", () => {
     expect(res.status).toBe(200);
     expect(sendOwnerReport.mock.calls[0]?.[2]).toMatchObject({
       kind: "weekly",
-      to: "alex.ruiz@turbineh.com",
+      to: "alex.ruiz@yesai.pro",
       staging: false,
       dryRun: false,
     });

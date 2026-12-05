@@ -15,7 +15,7 @@ import {
  */
 type Db = Pick<pg.Pool, "query">;
 
-export const DEFAULT_OWNER_REPORT_EMAIL = "alex.ruiz@turbineh.com";
+export const DEFAULT_OWNER_REPORT_EMAIL = "alex.ruiz@yesai.pro";
 export const MAX_REPORT_ATTEMPTS = 3;
 
 // Brand (docs/PLAN.md, packages/assembler handover): navy page, cream cards, ink text, amber = money/savings.

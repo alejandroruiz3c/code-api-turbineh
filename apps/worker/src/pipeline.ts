@@ -169,7 +169,7 @@ export function forcedFailureRequested(
 const git = (dir: string, ...args: string[]) =>
   execFileSync(
     "git",
-    ["-c", "user.name=CODE-API-TURBINEH", "-c", "user.email=builds@turbineh.com", ...args],
+    ["-c", "user.name=CODE-API-TURBINEH", "-c", "user.email=alex.ruiz@yesai.pro", ...args],
     {
       cwd: dir,
       stdio: "pipe",

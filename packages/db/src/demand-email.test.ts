@@ -150,7 +150,7 @@ describe("sendDemandEmails", () => {
       confirmation: "sent",
       ownerAlert: "sent",
     });
-    expect(sent.map((s) => s.to[0])).toEqual(["person@example.com", "alex.ruiz@turbineh.com"]);
+    expect(sent.map((s) => s.to[0])).toEqual(["person@example.com", "alex.ruiz@yesai.pro"]);
     expect(sent[0]?.key).toBe("demand-confirmation-7");
     expect(state[0]?.confirmation_sent_at).toBeInstanceOf(Date);
     // Second caller (web poll after the worker): nothing more is sent.
@@ -177,7 +177,7 @@ describe("sendDemandEmails", () => {
       confirmation: "skipped",
       ownerAlert: "sent",
     });
-    expect(sent.map((s) => s.to[0])).toEqual(["alex.ruiz@turbineh.com"]);
+    expect(sent.map((s) => s.to[0])).toEqual(["alex.ruiz@yesai.pro"]);
   });
 
   it("a failed send is released for a retry, logged without personal data, and never throws", async () => {
