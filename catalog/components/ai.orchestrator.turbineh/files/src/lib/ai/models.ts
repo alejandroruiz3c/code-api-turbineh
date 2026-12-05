@@ -78,7 +78,7 @@ export class AiTrialLimitError extends UserFacingError {
 export class AiRefusedError extends UserFacingError {}
 
 const TRIAL_FALLBACK =
-  "You've reached the trial limit of the TurbineH orchestration. Contact alex.ruiz@turbineh.com to continue.";
+  "You've reached the trial limit of the TurbineH orchestration. Contact alex.ruiz@yesai.pro to continue.";
 
 export interface ChatMessage {
   role: "system" | "user" | "assistant";

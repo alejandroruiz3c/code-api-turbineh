@@ -19,7 +19,7 @@ export type SendResult =
   { ok: true; id: string | null } | { ok: false; status: number; error: string };
 
 export interface Mailer {
-  /** Sender, e.g. `TurbineH <support@turbineh.com>`. */
+  /** Sender, e.g. `yesAI <alex.ruiz@yesai.pro>`. */
   readonly from: string;
   /** Where the owner's demand alerts go (`DEMAND_ALERT_EMAIL`). */
   readonly ownerAlertTo: string;
@@ -28,8 +28,8 @@ export interface Mailer {
   send(message: EmailMessage): Promise<SendResult>;
 }
 
-export const DEFAULT_EMAIL_FROM = "TurbineH <support@turbineh.com>";
-export const DEFAULT_DEMAND_ALERT_EMAIL = "alex.ruiz@turbineh.com";
+export const DEFAULT_EMAIL_FROM = "yesAI <alex.ruiz@yesai.pro>";
+export const DEFAULT_DEMAND_ALERT_EMAIL = "alex.ruiz@yesai.pro";
 export const DEFAULT_APP_URL = "https://software.turbineh.com";
 const RESEND_URL = "https://api.resend.com/emails";
 

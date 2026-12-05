@@ -655,9 +655,9 @@ export async function apply(c: Ctx): Promise<CommandResult> {
   git(
     c.cwd,
     "-c",
-    "user.name=TurbineH",
+    "user.name=yesAI",
     "-c",
-    "user.email=noreply@turbineh.com",
+    "user.email=alex.ruiz@yesai.pro",
     "commit",
     "-q",
     "-m",
@@ -895,9 +895,9 @@ export async function revert(c: Ctx): Promise<CommandResult> {
   git(
     c.cwd,
     "-c",
-    "user.name=TurbineH",
+    "user.name=yesAI",
     "-c",
-    "user.email=noreply@turbineh.com",
+    "user.email=alex.ruiz@yesai.pro",
     "revert",
     "--no-edit",
     e.commit,

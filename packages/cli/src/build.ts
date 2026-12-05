@@ -376,7 +376,7 @@ export function identity(cwd: string): { args: string[]; who: "yours" | "fallbac
     // not set
   }
   return {
-    args: ["-c", "user.name=TurbineH", "-c", "user.email=noreply@turbineh.com"],
+    args: ["-c", "user.name=yesAI", "-c", "user.email=alex.ruiz@yesai.pro"],
     who: "fallback",
   };
 }

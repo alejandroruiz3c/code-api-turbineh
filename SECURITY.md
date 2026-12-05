@@ -2,7 +2,7 @@
 
 ## Reporting a vulnerability
 
-Email **alex.ruiz@turbineh.com** with details and reproduction steps. Do not open a public issue.
+Email **alex.ruiz@yesai.pro** with details and reproduction steps. Do not open a public issue.
 
 ## Platform guarantees (design)
 

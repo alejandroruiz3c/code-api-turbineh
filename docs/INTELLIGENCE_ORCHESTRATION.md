@@ -9,7 +9,7 @@ MCP server from any coding agent. Decision record: ADR-0059.
 - **Auth:** `Authorization: Bearer tbh_ai_…` (your token; shown once — keep it in an environment variable)
 - **Trial:** $2 of usage per account. Every response carries `X-TurbineH-Trial-Remaining-USD`. At the limit every call
   answers **402** `application/problem+json` with `code: "trial_limit_reached"`: _"You've reached the trial limit of
-  the TurbineH orchestration ($2). Contact alex.ruiz@turbineh.com to continue."_
+  the TurbineH orchestration ($2). Contact alex.ruiz@yesai.pro to continue."_
 
 The examples use `TURBINEH_AI_TOKEN`:
 
@@ -225,7 +225,7 @@ DATABASE_URL="$STAGING_DATABASE_URL" DATABASE_CA_CERT="$STAGING_DATABASE_CA_CERT
 pnpm --filter @turbineh/db orchestration-report [--days 7] [--json]               # the orchestration view
 ```
 
-**Weekly email**: every Monday at 08:00 Europe/Madrid to `OWNER_REPORT_EMAIL` (default `alex.ruiz@turbineh.com`):
+**Weekly email**: every Monday at 08:00 Europe/Madrid to `OWNER_REPORT_EMAIL` (default `alex.ruiz@yesai.pro`):
 both products' KPIs this week vs the previous one, the top accounts, a link to `/ops/report` and three CSVs attached.
 Vercel Cron calls `GET /v1/cron/owner-report` on Mondays at 06:00 and 07:00 UTC with `Authorization: Bearer
 $CRON_SECRET`; the route sends at 08:00 Madrid time (one of the two runs, depending on summer/winter time), once per

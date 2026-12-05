@@ -12,7 +12,7 @@
 
 1. **Channel.** `packages/shared/src/email.ts` calls Resend's HTTP API (`POST https://api.resend.com/emails`) with plain
    `fetch` — no SDK. Configuration: `RESEND_API_KEY` (optional), `EMAIL_FROM` (default
-   `TurbineH <support@turbineh.com>`), `DEMAND_ALERT_EMAIL` (default `alex.ruiz@turbineh.com`), and the link base
+   `yesAI <alex.ruiz@yesai.pro>`), `DEMAND_ALERT_EMAIL` (default `alex.ruiz@yesai.pro`), and the link base
    `EMAIL_APP_URL` or `BETTER_AUTH_URL` (default `https://software.turbineh.com`). Without the key nothing is sent and a
    single warning is logged per process. Only TurbineH's own notices use it; generated client apps never do.
 2. **Priority-list confirmation.** For each `use_case_demand` row (uncovered or partial request, ADR-0052 §4) whose

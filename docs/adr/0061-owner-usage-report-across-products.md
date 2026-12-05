@@ -50,7 +50,7 @@
 5. **Weekly email** (`packages/db/src/owner-report-email.ts`, Resend as in ADR-0056, now with attachments): TurbineH
    brand (navy page, cream cards, amber button), both products' KPIs this week vs previous, top people, top library
    and orchestration accounts, a link to `/ops/report`, and `people.csv`, `library.csv`, `orchestration.csv` attached.
-   Recipient `OWNER_REPORT_EMAIL` (alias `ORCHESTRATION_REPORT_EMAIL`, default `alex.ruiz@turbineh.com`).
+   Recipient `OWNER_REPORT_EMAIL` (alias `ORCHESTRATION_REPORT_EMAIL`, default `alex.ruiz@yesai.pro`).
    - **Schedule**: Vercel Cron (`apps/web/vercel.json`) calls `GET /v1/cron/owner-report` on Mondays at 06:00 and
      07:00 UTC; the route sends only from Monday 08:00 Europe/Madrid, so the 06:00 UTC run sends in summer (CEST) and
      the 07:00 UTC run in winter (CET). Auth: Vercel's `Authorization: Bearer $CRON_SECRET` (constant-time compare;

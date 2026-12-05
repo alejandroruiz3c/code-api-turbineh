@@ -25,7 +25,7 @@ import {
 function mockMailer(fail = false) {
   const sent: EmailMessage[] = [];
   const mailer: Mailer = {
-    from: "TurbineH <support@turbineh.com>",
+    from: "yesAI <alex.ruiz@yesai.pro>",
     ownerAlertTo: "owner@example.com",
     appUrl: "https://software.example.test",
     async send(m): Promise<SendResult> {

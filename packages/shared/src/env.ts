@@ -64,9 +64,9 @@ export const envSchema = z.object({
 
   /** Platform email via Resend (ADR-0056). Optional: without it, priority-list and demand emails are skipped. */
   RESEND_API_KEY: optionalString,
-  /** Sender of platform emails; default `TurbineH <support@turbineh.com>`. */
+  /** Sender of platform emails; default `yesAI <alex.ruiz@yesai.pro>`. */
   EMAIL_FROM: optionalString,
-  /** Owner alert for each uncovered request (ADR-0052 demand); default alex.ruiz@turbineh.com. */
+  /** Owner alert for each uncovered request (ADR-0052 demand); default alex.ruiz@yesai.pro. */
   DEMAND_ALERT_EMAIL: optionalString,
 
   /**

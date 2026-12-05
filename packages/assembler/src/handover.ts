@@ -82,7 +82,7 @@ only happen in the app's AI features (\`src/lib/ai/\`); the rest of the app does
 ### Data processing (DPA) and service levels (SLA)
 
 The TurbineH gateway processes the text your app sends to it. A data processing agreement (DPA) and service levels
-(SLA) for the gateway are not published yet; ask for them at support@turbineh.com before sending personal data through
+(SLA) for the gateway are not published yet; ask for them at alex.ruiz@yesai.pro before sending personal data through
 it. With option 2, your own provider's terms apply.
 `;
 }

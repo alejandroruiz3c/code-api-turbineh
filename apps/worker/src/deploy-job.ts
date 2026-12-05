@@ -140,7 +140,7 @@ export async function processDeployment(
         "-c",
         "user.name=CODE-API-TURBINEH",
         "-c",
-        "user.email=builds@turbineh.com",
+        "user.email=alex.ruiz@yesai.pro",
         "commit",
         "-q",
         "-m",
