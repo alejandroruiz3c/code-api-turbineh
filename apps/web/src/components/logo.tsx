@@ -1,6 +1,6 @@
-import { MARK_PATHS } from "./logo-paths";
+/* eslint-disable @next/next/no-img-element -- static SVG brand asset, no optimisation needed */
 
-/** yesAI brand: blue square with the white mark, plus the "yesAI" wordmark (unless `withWordmark` is false). */
+/** Official yesAI logo (vectorized from YES-AI/LOGO). Icon only when `withWordmark` is false. */
 export function Logo({
   className,
   withWordmark = true,
@@ -9,23 +9,12 @@ export function Logo({
   withWordmark?: boolean;
 }) {
   return (
-    <span
-      className={`inline-flex items-center gap-3 text-ink ${className ?? ""}`}
-      role="img"
-      aria-label="yesAI"
-    >
-      <span className="inline-grid h-9 w-9 flex-none place-items-center bg-blue text-white">
-        <svg viewBox="0 0 48 48" fill="currentColor" className="h-7 w-7" aria-hidden="true">
-          {MARK_PATHS.map((d) => (
-            <path key={d} d={d} />
-          ))}
-        </svg>
-      </span>
+    <span className={`inline-flex items-center ${className ?? ""}`}>
       {withWordmark ? (
-        <span aria-hidden="true" className="text-xl font-semibold tracking-tight">
-          yesAI
-        </span>
-      ) : null}
+        <img src="/brand/logo-yesai.svg" alt="yesAI" width={133} height={36} className="block h-9 w-auto" />
+      ) : (
+        <img src="/brand/icon-yesai.svg" alt="yesAI" width={38} height={36} className="block h-9 w-auto" />
+      )}
     </span>
   );
 }
