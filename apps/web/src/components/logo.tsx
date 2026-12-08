@@ -11,9 +11,21 @@ export function Logo({
   return (
     <span className={`inline-flex items-center ${className ?? ""}`}>
       {withWordmark ? (
-        <img src="/brand/logo-yesai.svg" alt="yesAI" width={133} height={36} className="block h-9 w-auto" />
+        <img
+          src="/brand/logo-yesai.svg"
+          alt="yesAI"
+          width={133}
+          height={36}
+          className="block h-9 w-auto"
+        />
       ) : (
-        <img src="/brand/icon-yesai.svg" alt="yesAI" width={38} height={36} className="block h-9 w-auto" />
+        <img
+          src="/brand/icon-yesai.svg"
+          alt="yesAI"
+          width={38}
+          height={36}
+          className="block h-9 w-auto"
+        />
       )}
     </span>
   );
